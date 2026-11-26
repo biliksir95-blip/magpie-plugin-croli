@@ -1,0 +1,28 @@
+{
+  "name": "magpie-plugin-croli",
+  "version": "0.7.0",
+  "description": "Magpie provider for Croli's free models. Runs standalone: it reuses your existing Croli login, registers its own device key, and signs requests itself, so the Croli app does not need to be running.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "croli"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "Croli (standalone)",
+    "summary": {
+      "en": "Use Croli's free models without Croli running: the plugin reuses your Croli login, registers its own device key, and signs requests itself.",
+      "zh": "无需运行 Croli 即可使用免费模型：插件复用你的 Croli 登录，自行注册设备密钥并签名请求。"
+    },
+    "maxConcurrency": 2
+  },
+  "scripts": {
+    "test": "node test/run-test.mjs && node test/native-test.mjs"
+  }
+}
